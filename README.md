@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Co-Founder & Technical Lead at Vexonova · LLM Team Lead
+  Co-Founder & AI Engineer at Vexonova · LLM Team Lead
 </p>
 
 <p align="center">
