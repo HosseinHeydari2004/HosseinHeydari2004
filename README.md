@@ -136,7 +136,7 @@ Areas I am actively developing:
 
 At Vexonova, I contribute to technical direction, system architecture, repository review, engineering practice, and delivery across LLM/RAG, agentic AI, computer vision, and applied AI products.
 
-As **LLM Team Lead**, I focus on turning model capabilities into reliable software: designing retrieval systems, defining integration boundaries, supporting team implementation, and guiding projects from prototype to deployable product.
+As **AI Engineer** & **LLM Team Lead**, I focus on turning model capabilities into reliable software: designing retrieval systems, defining integration boundaries, supporting team implementation, and guiding projects from prototype to deployable product.
 
 ## Contact
 
