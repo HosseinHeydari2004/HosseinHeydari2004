@@ -36,6 +36,29 @@ At **Vexonova**, I contribute to AI engineering and lead the LLM workstream, hel
 
 ## Featured projects
 
+### [SupportPilot](https://github.com/HosseinHeydari2004/SupportPilot) — RAG foundation for customer-support automation
+
+<sub>🚧 Actively in development · Building the retrieval layer first</sub>
+
+SupportPilot is an evolving AI customer-support project designed to help businesses answer questions from their own knowledge base. The current work is focused on building a reliable, testable RAG foundation before expanding into the complete support workflow.
+
+**Implemented in the repository**
+- Document ingestion for **PDF, DOCX, and TXT**, with source and document metadata.
+- Recursive chunking with configurable chunk size and overlap, plus chunk IDs and ordering metadata.
+- Local **BAAI/bge-m3** embeddings and a persistent **ChromaDB** vector store.
+- A common retriever interface with **dense semantic retrieval**, **BM25 sparse retrieval**, and a **hybrid retriever**.
+- Hybrid retrieval combines dense and sparse result lists using weighted **Reciprocal Rank Fusion (RRF)**.
+- Sparse index refresh support and configurable retrieval limits/weights.
+- Unit, integration, and real-loader test areas for the ingestion foundation.
+
+**Current development stage:** the RAG ingestion and retriever foundation is being developed. Reranking, the end-to-end grounded answer flow, evaluation, and the broader customer-support features remain part of the ongoing roadmap; they are not presented here as completed capabilities.
+
+**My work:** project author and implementation of the document ingestion, chunking, embedding, vector-store, and retrieval components.
+
+**Stack:** Python · LangChain · BGE-M3 · ChromaDB · BM25 · RRF · Pytest
+
+---
+
 ### [TeamDocs AI](https://github.com/HosseinHeydari2004/TeamDocs-AI) — Agentic engineering knowledge assistant
 
 An engineering assistant that answers questions from team documents with traceable sources and can inspect GitHub repositories, issues, and pull requests through read-only tools.
