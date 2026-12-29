@@ -1,149 +1,192 @@
-<h1 align="center">Hossein Heydari</h1>
+<div align="center">
 
-<p align="center">
-  <strong>AI Engineer · LLM, RAG & Agentic Systems · Computer Vision</strong>
-</p>
+# Hossein Heydari
 
-<p align="center">
-  Co-Founder & AI Engineer at Vexonova · LLM Team Lead
-</p>
+### AI Engineer · LLM & RAG Systems · Agentic AI · Computer Vision
 
-<p align="center">
-  I build AI systems that turn documents, code, and visual data into grounded, observable, deployable products.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&height=42&lines=Building+grounded+LLM+applications;Designing+retrieval+and+agentic+systems;Turning+AI+research+into+reliable+software;Engineering+practical+computer+vision+systems" alt="Animated professional titles" />
 
-<p align="center">
-  <a href="https://github.com/HosseinHeydari2004"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/hossein-heydari2004"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/mrhosseinheydari"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="mailto:hosseinheydari992020@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://t.me/Hossein_h830"><img src="https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<p>I build practical AI systems that connect models to useful data, reliable APIs, and real workflows.</p>
+<p>
+<a href="https://github.com/HosseinHeydari2004"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/hossein-heydari2004"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.kaggle.com/mrhosseinheydari"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="mailto:hosseinheydari992020@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://t.me/Hossein_h830"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
+</div>
 
 ---
 
-## About me
+## About
 
-I am a Computer Engineering student and AI Engineer focused on building reliable AI software—not isolated model demos. My work spans document ingestion, retrieval, grounded generation, agent workflows, APIs, testing, and containerized deployment.
+I am a Computer Engineering student and AI Engineer focused on engineering useful AI software—not just experimenting with models. My work spans document ingestion, retrieval, grounded generation, agent orchestration, computer vision, APIs, testing, and containerized applications.
 
-At **Vexonova**, I help shape technical direction and lead the LLM workstream across RAG, LLM applications, and AI-agent systems. My background in machine learning, computer vision, and data science helps me work across structured data, documents, images, and real operational constraints.
+At **Vexonova**, I contribute to AI engineering and lead the LLM workstream, helping shape system architecture, retrieval workflows, implementation practices, and product delivery.
 
 > **Build deeply. Measure honestly. Ship useful AI.**
 
-## What I build
+## Current focus
 
-- **RAG systems** — retrieval pipelines with citations, refusal behavior, evaluation, and document lifecycle considerations.
-- **Document intelligence** — PDF, DOCX, Markdown, source code, web content, OCR, and Persian/English documents.
-- **Agentic systems** — bounded tool use, routing, retrieval agents, GitHub-aware workflows, and human-controlled actions.
-- **Applied LLM products** — structured outputs, provider fallbacks, APIs, user interfaces, and Dockerized services.
-- **Computer vision & medical AI** — practical image-analysis pipelines and model-serving workflows.
+- **RAG engineering:** retriever design, dense and sparse search, hybrid fusion, reranking, and retrieval evaluation.
+- **AI agents:** tool interfaces, routing, stateful workflows, scoped permissions, and multi-agent coordination.
+- **LLM applications:** grounded responses, structured outputs, provider integration, and dependable backend services.
+- **Document intelligence:** multi-format ingestion, OCR, metadata, source attribution, and multilingual documents.
+- **Applied computer vision:** image classification, segmentation, explainability, and model-serving workflows.
 
-## Featured work
+## Featured projects
 
 ### [TeamDocs AI](https://github.com/HosseinHeydari2004/TeamDocs-AI) — Agentic engineering knowledge assistant
 
-An AI assistant for teams to search their documents and inspect GitHub repositories, issues, and pull requests with verifiable sources.
+An engineering assistant that answers questions from team documents with traceable sources and can inspect GitHub repositories, issues, and pull requests through read-only tools.
 
-- Hybrid retrieval: dense embeddings + BM25, fused with weighted reciprocal-rank fusion.
-- Ingests PDF, DOCX, PPTX, Markdown, text, source code, and approved web pages.
-- Main agent routes requests to RAG and read-only GitHub agents; runs are bounded by tool-call, recursion, and timeout limits.
-- Citations, insufficient-evidence responses, incremental indexing, model fallback, FastAPI, Docker Compose, and a browser UI.
-- Security-minded design: SSRF-safe URL import, secret handling, read-only GitHub tools, and untrusted-content treatment.
-- Evaluation artifacts and a pytest suite cover retrieval, ingestion, configuration, agents, APIs, and web loading.
+- Hybrid retrieval combines dense embeddings and BM25 with weighted Reciprocal Rank Fusion.
+- Ingests office documents, Markdown, source code, and approved web pages.
+- A main agent routes requests to specialized RAG and GitHub agents.
+- Includes citations, insufficient-evidence behavior, incremental indexing, provider fallback, and bounded agent execution.
+- Security-minded controls include SSRF-safe URL ingestion, read-only GitHub access, and treating retrieved content as untrusted data.
+- Includes pytest coverage, smoke tests, and DeepEval-based RAG evaluation artifacts.
 
-**Current focus:** improving retrieval quality with measured experiments, reranking, and regression evaluation rather than adding features blindly.
+**My work:** project author and engineering implementation across the RAG pipeline, agent workflows, GitHub integration, API, and evaluation.
 
-**Stack:** Python · FastAPI · LangChain · ChromaDB · BM25 · OpenRouter · Ollama · GitHub MCP · Docker · pytest · DeepEval
+**Stack:** Python · FastAPI · LangChain · ChromaDB · BM25 · Docker · pytest · DeepEval
 
-### [ChemLib AI](https://github.com/AI-Builders-Iran/ChemLib-AI) — Multilingual library RAG
+---
 
-A document-intelligence assistant for a university chemistry library. Students can ask Persian or English questions over the library’s own documents and receive grounded answers with book and page citations.
+### [ChemLib AI](https://github.com/Vexonova-ai/ChemLib-AI) — Multilingual chemistry-library assistant
 
-- Handles digital and scanned documents through extraction plus OCR fallback.
-- Uses local BGE-M3 embeddings and persistent ChromaDB storage.
-- Refuses before generation when retrieval evidence is insufficient.
-- Supports document-scoped chat, cross-source comparison, private session documents, and library-admin ingestion workflows.
-- Includes structured extraction, provider fallback, FastAPI, Docker, pytest, and a RAGAS evaluation workflow.
+A document-intelligence application for a university chemistry library. It answers Persian and English questions over library materials and provides book/page citations.
 
-**My contribution:** LLM Team Lead; contributing to the LLM/RAG architecture, engineering workflow, structured outputs, and application integration.
+- Handles digital and scanned documents, using OCR for scanned pages.
+- Uses local BGE-M3 embeddings and a persistent ChromaDB vector store.
+- Supports source comparison, session-scoped private documents, and library-admin ingestion workflows.
+- Uses grounded answer generation and can report when evidence is insufficient.
+- Includes structured extraction, FastAPI, NiceGUI, pytest, and an evaluation workflow.
 
-**Stack:** Python · LangChain · BGE-M3 · ChromaDB · OCR · FastAPI · NiceGUI · OpenRouter · Pydantic · pytest · Docker · RAGAS
+**My contribution:** LLM Team Lead; contributing to the LLM/RAG architecture, engineering workflow, structured outputs, and application integration as part of the team.
+
+**Stack:** Python · LangChain · BGE-M3 · ChromaDB · OCR · FastAPI · Pydantic · NiceGUI · Docker
+
+---
+
+### [Kidney Stone Classification & Segmentation](https://github.com/HosseinHeydari2004/kidney-stone-classification-segmentation) — Explainable AI for renal CT
+
+A research-oriented medical imaging workbench combining classification, segmentation, and visual interpretability for kidney CT images.
+
+- ResNet-50 classifies images into cyst, normal, stone, and tumor categories.
+- A Modified U-Net produces binary kidney-stone segmentation masks.
+- Grad-CAM provides class-specific and segmentation-related visual explanations.
+- Includes a React + TypeScript dashboard, FastAPI inference service, and Docker configurations.
+- The repository reports 98.89% classification accuracy on its held-out test set and 97.816% pixel Dice on a dedicated 125-pair segmentation test set.
+
+**My work:** repository author and implementation of the integrated classification, segmentation, explainability, API, and dashboard workflow. These are research results, not evidence of clinical validation; evaluation limitations are documented in the repository.
+
+**Stack:** PyTorch · ResNet-50 · U-Net · Grad-CAM · FastAPI · React · TypeScript · Docker
+
+---
 
 ### [SmartDocs-RAG](https://github.com/HosseinHeydari2004/SmartDocs-RAG) — Metadata-aware document search
 
-A deployable document RAG application that combines semantic search with metadata-aware filtering. It supports OCR for scanned Persian and English documents, local embeddings, persistent indexing, a FastAPI backend, Streamlit UI, Docker, and tests for ingestion and API behavior.
+A document RAG application combining semantic search with metadata filters so answers can be grounded in relevant passages.
 
-**Stack:** Python · FastAPI · Streamlit · LangChain · ChromaDB · sentence-transformers · Tesseract · Docker · pytest
+- Supports PDF, Word, Markdown, and other document formats.
+- OCR pipeline supports scanned Persian and English documents.
+- Uses local Hugging Face embeddings and persistent ChromaDB storage.
+- Exposes a FastAPI backend and Streamlit interface, with Docker deployment support.
 
-### [simple-pdf-rag](https://github.com/HosseinHeydari2004/simple-pdf-rag) — Clean RAG baseline
+**My work:** repository author and implementation of document ingestion, metadata-aware retrieval, API, and application integration.
 
-A compact end-to-end RAG application for PDF, DOCX, TXT, and Markdown. It demonstrates the essentials clearly: loading, chunking, local embeddings, persistent vector search, grounded answers with source citations, provider-agnostic generation, Streamlit, FastAPI, and Docker Compose.
+**Stack:** Python · FastAPI · LangChain · ChromaDB · sentence-transformers · Tesseract · Streamlit · Docker
 
-### [RAG: From Zero to Advanced](https://github.com/HosseinHeydari2004/RAG-Tutorial-From-Zero-to-Advanced) — English/Persian-first learning path
+---
 
-An open, hands-on tutorial series that progresses from first-principles RAG to ingestion, cleaning, metadata, chunking, embeddings, vector databases, indexing, and retrieval. The next modules focus on evaluation, hybrid retrieval, reranking, agentic RAG, and production systems.
+### [Brain MRI Tumor Analysis](https://github.com/HosseinHeydari2004/Brain-MRI-Tumor-Analysis) — MRI classification and segmentation
 
-## RAG engineering progression
+A two-stage MRI analysis pipeline using a ResNet34 classifier and a UNet3+-style segmentation model. When a tumor is detected, the application produces a mask and visual localization artifacts such as bounding boxes, contours, and overlays.
 
-| Stage | Project | Engineering focus |
-|---|---|---|
-| Foundation | [simple-pdf-rag](https://github.com/HosseinHeydari2004/simple-pdf-rag) | End-to-end RAG, citations, UI, API, and Docker |
-| Retrieval control | [SmartDocs-RAG](https://github.com/HosseinHeydari2004/SmartDocs-RAG) | Metadata-aware filtering and OCR-aware ingestion |
-| Domain application | [ChemLib AI](https://github.com/AI-Builders-Iran/ChemLib-AI) | Multilingual, OCR, refusal logic, admin workflows, and evaluation |
-| Advanced retrieval & agents | [TeamDocs AI](https://github.com/HosseinHeydari2004/TeamDocs-AI) | Hybrid retrieval, agent routing, GitHub MCP, security, and evaluation |
+- Four classes: glioma, meningioma, pituitary, and no tumor.
+- Segmentation, probability maps, and downloadable visual reports.
+- Streamlit interface, FastAPI endpoints, and Docker support.
+
+**My work:** repository author and implementation of the model-inference and application workflow.
+
+**Stack:** PyTorch · ResNet34 · UNet3+ · OpenCV · FastAPI · Streamlit · Docker
+
+---
+
+### Learning repositories
+
+| Repository | Focus |
+|---|---|
+| [RAG: From Zero to Advanced](https://github.com/HosseinHeydari2004/RAG-Tutorial-From-Zero-to-Advanced) | Hands-on RAG curriculum: ingestion, parsing, chunking, embeddings, vector search, evaluation, and retrieval optimization. |
+| [AI Agents: From Zero to Advanced](https://github.com/HosseinHeydari2004/AI-Agents-From-Zero-to-Advanced) | Project-based path from tool-calling agents to stateful orchestration, multi-agent patterns, safety, and production engineering. |
+
+## Technical expertise
+
+**LLM & RAG engineering**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat)
+![BM25](https://img.shields.io/badge/BM25-Hybrid_Search-64748B?style=flat)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+
+**AI agents & orchestration**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-475569?style=flat)
+![DeepEval](https://img.shields.io/badge/DeepEval-Evaluation-2563EB?style=flat)
+
+**Backend & software delivery**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+
+**Machine learning & computer vision**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![MONAI](https://img.shields.io/badge/MONAI-0054A6?style=flat)
 
 ## Engineering principles
 
-1. **Retrieve before generating.** If the evidence is weak, the system should say so instead of guessing.
-2. **Measure retrieval separately from generation.** A good-looking answer can still be based on poor retrieval.
-3. **Make outputs structured.** Pydantic schemas turn LLM responses into reliable application contracts.
-4. **Treat external content as untrusted.** Documents, web pages, and tool results are data—not instructions.
-5. **Bound agent behavior.** Tool limits, timeouts, scoped permissions, and user approval matter more than unconstrained autonomy.
-6. **Build incrementally.** Add complexity only when it solves a measurable product or reliability problem.
+1. **Evidence before generation.** Retrieve relevant context and expose sources; do not disguise missing evidence as certainty.
+2. **Measure retrieval independently.** Evaluate recall and ranking before attributing answer quality to the language model.
+3. **Prefer explicit contracts.** Validate inputs and outputs, use typed schemas, and keep service boundaries understandable.
+4. **Treat external content as untrusted.** Documents, web pages, and tool responses must never silently become privileged instructions.
+5. **Constrain agent capabilities.** Apply least privilege, timeouts, bounded execution, and human approval for consequential actions.
+6. **Design for inspection.** Logs, traces, evaluation datasets, and reproducible tests make failures diagnosable.
+7. **Earn production readiness.** Reliability, security, deployment, and maintainability are engineering requirements—not README adjectives.
 
-## AI-agent direction
+## GitHub statistics
 
-I am expanding from RAG systems into reliable AI-agent engineering. My focus is on workflow-first agents that can retrieve, reason, use scoped tools, and report their work transparently—not agents that act without controls.
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=HosseinHeydari2004&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub account statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HosseinHeydari2004&layout=compact&hide_border=true&theme=tokyonight" alt="Most used programming languages on GitHub" />
+</div>
 
-Areas I am actively developing:
-
-- Agent routing and multi-agent coordination
-- Tool design, permission boundaries, and human-in-the-loop approvals
-- Stateful workflows, retries, timeouts, and idempotent operations
-- Tracing, evaluation, and failure analysis for agent systems
-- Retrieval quality improvements: reranking, query transformation, and regression testing
-
-## Applied AI beyond RAG
-
-| Project | Description | Stack |
-|---|---|---|
-| [Brain-MRI-Tumor-Analysis](https://github.com/HosseinHeydari2004/Brain-MRI-Tumor-Analysis) | Deep-learning MRI tumor analysis with an interactive web interface and deployment-oriented workflow. | PyTorch · OpenCV · FastAPI · Docker |
-| [MedArtifact](https://github.com/HosseinHeydari2004/MedArtifact) | Toolkit for detecting and correcting common MRI/CT image artifacts before model training. | MONAI · OpenCV |
-| [Data-Science-Laboratory](https://github.com/HosseinHeydari2004/Data-Science-Laboratory) | Modular application for preprocessing, EDA, feature engineering, training, and evaluation. | scikit-learn · Streamlit |
-| [IAI-001 Safety Monitoring System](https://github.com/AI-Builders-Iran/IAI-001-Safety-Monitoring-System) | Computer-vision-to-LLM system for structured workplace HSE reporting. | YOLOv8 · Qwen2.5 · FastAPI · Docker · Gradio |
-
-## Technology
-
-**LLM, RAG & agents:** Python · LangChain · ChromaDB · BM25 · BGE-M3 · Hugging Face · OpenRouter · Ollama · GitHub MCP · Pydantic · DeepEval · RAGAS
-
-**Backend & delivery:** FastAPI · Streamlit · NiceGUI · Gradio · Docker · Docker Compose · pytest · Git · SQL
-
-**Machine learning & vision:** PyTorch · TensorFlow · Keras · OpenCV · scikit-learn · MONAI
-
-## Leadership
-
-### Vexonova
-
-At Vexonova, I contribute to technical direction, system architecture, repository review, engineering practice, and delivery across LLM/RAG, agentic AI, computer vision, and applied AI products.
-
-As **AI Engineer** & **LLM Team Lead**, I focus on turning model capabilities into reliable software: designing retrieval systems, defining integration boundaries, supporting team implementation, and guiding projects from prototype to deployable product.
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HosseinHeydari2004&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+</div>
 
 ## Contact
 
-- GitHub: [HosseinHeydari2004](https://github.com/HosseinHeydari2004)
-- LinkedIn: [Hossein Heydari](https://www.linkedin.com/in/hossein-heydari2004)
-- Kaggle: [mrhosseinheydari](https://www.kaggle.com/mrhosseinheydari)
-- Email: [hosseinheydari992020@gmail.com](mailto:hosseinheydari992020@gmail.com)
-- Telegram: [@Hossein_h830](https://t.me/Hossein_h830)
+- **LinkedIn:** [Hossein Heydari](https://www.linkedin.com/in/hossein-heydari2004)
+- **Kaggle:** [@mrhosseinheydari](https://www.kaggle.com/mrhosseinheydari)
+- **Email:** [hosseinheydari992020@gmail.com](mailto:hosseinheydari992020@gmail.com)
+- **Telegram:** [@Hossein_h830](https://t.me/Hossein_h830)
+- **GitHub:** [@HosseinHeydari2004](https://github.com/HosseinHeydari2004)
 
-<p align="center"><i>Build deeply. Measure honestly. Ship useful AI.</i></p>
+<div align="center">
+
+---
+
+*Engineering AI systems that are grounded, measurable, and built to be used.*
+
+</div>
